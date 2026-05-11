@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_URL = "https://quickshare-server.vercel.app";
+const API_URL = "https://quick-share-app-server.vercel.app";
 
 function App() {
   const [tab, setTab] = useState('text');
